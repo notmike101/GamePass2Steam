@@ -24,6 +24,8 @@ internal static class Program
         IdentityChecks.Run();
 
         ProcessChecks.Run();
+
+        FilterChecks.Run();
         var choose = typeof(MainForm).Assembly.GetType("GamePass2Steam.ArtworkUi")!.GetMethod("Choose", BindingFlags.Static | BindingFlags.NonPublic)!;
         foreach (var status in new[] { HttpStatusCode.Unauthorized, HttpStatusCode.Forbidden, HttpStatusCode.TooManyRequests })
         foreach (string query in new[] { "Another title", "123" })
