@@ -65,7 +65,7 @@ internal static class Program
             { Console.Error.WriteLine(failure?.ToString() ?? "FAIL chooser did not stop cleanly after one request"); return 1; }
             Console.WriteLine($"PASS chooser propagates HTTP {(int)status} from {(query == "123" ? "ID" : "title")} search and closes");
         }
-        Console.WriteLine("7 Windows UI checks passed");
+        Console.WriteLine("11 Windows UI/native/log checks passed");
         return 0;
     }
 
